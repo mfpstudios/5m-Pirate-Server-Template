@@ -1,0 +1,2 @@
+-- Client script for pirate_crews
+-- Currently handled via chat commands, so no client logic needed yet.

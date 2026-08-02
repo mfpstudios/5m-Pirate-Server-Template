@@ -1,0 +1,2 @@
+-- Server side logic is not strictly needed for basic FiveM Mumble proximity voice.
+-- Voice channels and targets are handled client-side natively by the engine.

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CVehicleModelInfo__InitDataList>
+  <residentTxd>vehshare</residentTxd>
+  <residentAnims />
+  <InitDatas>
+    <Item>
+      <modelName>victory</modelName>
+      <txdName>victory</txdName>
+      <handlingId>MARQUIS</handlingId>
+      <gameName>victory</gameName>
+      <vehicleMakeName />
+      <expressionDictName />
+      <expressionName />
+      <animConvRoofDictName />
+      <animConvRoofName />
+      <animConvRoofWindowsDictName />
+      <animConvRoofWindowsName />
+      <vehicleClass>VC_BOAT</vehicleClass>
+      <wheelType>VWT_SPORT</wheelType>
+      <bodyStyle>BS_BOAT</bodyStyle>
+      <flags>FLAG_IS_VAN FLAG_CAN_STAND_ON_TOP</flags>
+      <type>VEHICLE_TYPE_BOAT</type>
+      <modelFlags>0x0</modelFlags>
+      <handlingFlags>0x0</handlingFlags>
+      <seatOffsetDist>0.000000</seatOffsetDist>
+      <seatOffsetDistCtrlDir>0.000000</seatOffsetDistCtrlDir>
+    </Item>
+  </InitDatas>
+  <txdRelationships />
+</CVehicleModelInfo__InitDataList>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Pirate Character Creation</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="char-creator" class="hidden">
+        <div class="glass-panel">
+            <h1>Wer bist du, Fremder?</h1>
+            <p>Trage dich in die Heuerrolle ein.</p>
+            
+            <div class="input-group">
+                <input type="text" id="firstname" placeholder="Vorname">
+                <input type="text" id="lastname" placeholder="Nachname">
+            </div>
+            
+            <div class="gender-selection">
+                <button class="gender-btn active" data-gender="m">Männlich</button>
+                <button class="gender-btn" data-gender="f">Weiblich</button>
+            </div>
+            
+            <button id="submit-btn" class="submit-btn">Ins Logbuch eintragen</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
